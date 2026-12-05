@@ -1,4 +1,6 @@
 Weather Forecast — Editorial Data & Clustering Dashboard
+
+Weather Forecast — Editorial Data & Clustering Dashboard
 A front-end weather dashboard built with HTML, CSS, and vanilla JavaScript that combines an editorial frosted-glass interface with live telemetry, client-side K-Means pattern clustering, interactive charts, and a browser-based Data Collection Hub. It uses the free Open-Meteo Forecast and Geocoding APIs with no API key required.
 Features
  * Editorial Interface & Navigation
